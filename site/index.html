@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram - Fernando Pessoa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <h1 class="logo">Instagram</h1>
+
+        <nav>
+            <a href="#" class="menu-item"><span>⌂</span> Início</a>
+            <a href="#" class="menu-item"><span>⌕</span> Pesquisa</a>
+            <a href="#" class="menu-item"><span>◎</span> Explorar</a>
+            <a href="#" class="menu-item"><span>▶</span> Reels</a>
+            <a href="/mensagens" class="menu-item"><span>✉</span> Mensagens</a>
+            <a href="#" class="menu-item"><span>♡</span> Notificações</a>
+            <a href="#" class="menu-item"><span>＋</span> Criar</a>
+
+            <a href="#" class="menu-item">
+                <img class="small-avatar" src="/imagens/fp6.jpg" alt="Fernando Pessoa">
+                Perfil
+            </a>
+        </nav>
+
+        <div class="bottom-menu">
+            <a href="#" class="menu-item">☰ Mais</a>
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <section class="profile">
+
+            <div class="profile-photo">
+                <img src="/imagens/fp6.jpg" alt="Fernando Pessoa">
+            </div>
+
+            <div class="profile-info">
+
+                <div class="username-row">
+                    <h2>fernandopessoa</h2>
+                    <span class="verified">✔</span>
+                    <button class="follow-btn" id="followBtn">Seguir</button>
+                    <a href="/mensagens" class="message-btn">Enviar mensagem</a>
+                    <button class="more-btn">•••</button>
+                </div>
+
+                <div class="statistics">
+                    <span><strong>127</strong> publicações</span>
+                    <span><strong id="followers">85 200</strong> seguidores</span>
+                    <span><strong>350</strong> a seguir</span>
+                </div>
+
+                <div class="biography">
+                    <strong>Fernando Pessoa</strong>
+                    <span class="category">Escritor(a)</span>
+
+                    ✒️ Poeta português<br>
+                    📍 Lisboa, Portugal 🇵🇹<br>
+                    🎭 Criador de vários heterónimos<br>
+                    📖 "A minha pátria é a língua portuguesa."<br>
+
+                    <a href="#">#Literatura #Poesia #FernandoPessoa</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="highlights">
+
+            <div class="highlight">
+                <div class="highlight-circle">📚</div>
+                <p>Obras</p>
+            </div>
+
+            <div class="highlight">
+                <div class="highlight-circle">🎭</div>
+                <p>Heterónimos</p>
+            </div>
+
+            <div class="highlight">
+                <div class="highlight-circle">✒️</div>
+                <p>Poemas</p>
+            </div>
+
+            <div class="highlight">
+                <div class="highlight-circle">🇵🇹</div>
+                <p>Lisboa</p>
+            </div>
+
+        </section>
+
+        <div class="profile-tabs">
+            <div class="tab active">▦ PUBLICAÇÕES</div>
+            <div class="tab">▶ REELS</div>
+            <div class="tab">▣ IDENTIFICADOS</div>
+        </div>
+
+        <section class="posts-grid"></section>
+
+        <footer>
+            Sobre · Ajuda · Privacidade · Termos · Português
+            <p>© 2026 INSTAGRAM - PROJETO ESCOLAR</p>
+        </footer>
+
+    </main>
+
+    <div id="postModal" class="modal">
+
+        <div class="modal-content">
+
+            <button class="close-modal" onclick="closePost()">×</button>
+
+            <div class="modal-image">
+                <img id="modalImage" src="" alt="Publicação">
+            </div>
+
+            <div class="modal-details">
+
+                <div class="modal-user">
+                    <img class="small-avatar" src="/imagens/fp6.jpg" alt="Fernando Pessoa">
+                    <strong>fernandopessoa</strong>
+                    <span class="verified">✔</span>
+                </div>
+
+                <p id="postDescription"></p>
+
+                <div class="modal-actions">
+                    <button id="likeBtn" onclick="likePost()">♡</button>
+                    <button>💬</button>
+                    <button>➤</button>
+                </div>
+
+                <p id="likeCount">Gostos: 2450</p>
+
+                <div class="comment-area">
+                    <input id="commentInput" placeholder="Adiciona um comentário...">
+                    <button onclick="addComment()">Publicar</button>
+                </div>
+
+                <div id="comments"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
